@@ -23,8 +23,18 @@ export type Post = Link & {
 
 export type Section = { id: string; title: string; links: Link[] };
 
+export type Parish = {
+  mass: { days: string; times: string }[];
+  confession?: string;
+  address: string;
+  phone: string;
+  officeHours?: string;
+  maps: { apple: string; google: string };
+};
+
 export type LinksData = {
   meta: { updatedAt: string; note?: string };
+  parish: Parish;
   featured: Link[];
   posts: Post[];
   sections: Section[];
@@ -39,16 +49,18 @@ function isLive<T extends Link>(item: T, now: number) {
 export function getLinks(): LinksData {
   const d = data as LinksData;
   const now = Date.now();
+  // The grid is the three newest Instagram posts that send people to a link.
+  // A post's `start` is the moment it goes out, so scheduled posts appear on time.
+  const when = (p: Post) => Date.parse(p.start ?? p.postedAt ?? "0");
   const posts = d.posts
     .filter((p) => isLive(p, now))
-    .sort((a, b) => Date.parse(b.postedAt ?? "0") - Date.parse(a.postedAt ?? "0"))
-    .slice(0, 12);
-  // Keep the 3-up grid in full rows once there are at least three photos.
-  const shown = posts.length >= 3 ? posts.slice(0, posts.length - (posts.length % 3)) : posts;
+    .sort((a, b) => when(b) - when(a))
+    .slice(0, 3);
   return {
     meta: d.meta,
+    parish: d.parish,
     featured: d.featured.filter((l) => isLive(l, now)),
-    posts: shown,
+    posts,
     sections: d.sections
       .map((s) => ({ ...s, links: s.links.filter((l) => isLive(l, now)) }))
       .filter((s) => s.links.length > 0),

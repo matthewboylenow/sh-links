@@ -1,8 +1,8 @@
 import { getLinks, tracked, type Link } from "../lib/links";
 
-// Re-render at least hourly so anything past its end date drops off on its own,
-// even if nobody redeploys.
-export const revalidate = 3600;
+// Re-render every five minutes so scheduled posts appear soon after they go out
+// and anything past its end date drops off on its own, with no redeploy.
+export const revalidate = 300;
 
 function Arrow() {
   return (
@@ -28,7 +28,7 @@ function Row({ link, big }: { link: Link; big?: boolean }) {
 }
 
 export default function Page() {
-  const { featured, posts, sections } = getLinks();
+  const { parish, featured, posts, sections } = getLinks();
 
   return (
     <main className="page">
@@ -42,7 +42,29 @@ export default function Page() {
         </div>
       </header>
 
-      <p className="motto">Worshipping God, Serving Others, Making Disciples</p>
+      <section className="mass" aria-labelledby="mass-head">
+        <h2 id="mass-head" className="block__head">Mass times</h2>
+        <dl className="times">
+          {parish.mass.map((m) => (
+            <div key={m.days} className="times__row">
+              <dt>{m.days}</dt>
+              <dd>{m.times}</dd>
+            </div>
+          ))}
+          {parish.confession && (
+            <div className="times__row">
+              <dt>Confession</dt>
+              <dd>{parish.confession}</dd>
+            </div>
+          )}
+        </dl>
+        <p className="visit__addr">{parish.address}</p>
+        <div className="visit">
+          <a className="btn" href={parish.maps.apple}>Apple Maps</a>
+          <a className="btn" href={parish.maps.google}>Google Maps</a>
+          <a className="btn" href={`tel:+1${parish.phone.replace(/\D/g, "")}`}>Call</a>
+        </div>
+      </section>
 
       {featured.length > 0 && (
         <section className="block">
@@ -87,9 +109,17 @@ export default function Page() {
         <p>
           Saint Helen
           <br />
-          1600 Rahway Avenue, Westfield, NJ 07090
+          {parish.address}
           <br />
-          <a href="tel:+19082321214">908-232-1214</a>
+          <a href={`tel:+1${parish.phone.replace(/\D/g, "")}`}>{parish.phone}</a>
+          {parish.officeHours && (
+            <>
+              <br />
+              {parish.officeHours}
+            </>
+          )}
+          <br />
+          <span className="foot__motto">Worshipping God, Serving Others, Making Disciples</span>
         </p>
       </footer>
     </main>

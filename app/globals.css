@@ -47,11 +47,6 @@ img { display: block; max-width: 100%; }
   letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.85;
 }
 
-.motto {
-  padding: 22px 24px 20px;
-  font-family: var(--serif); font-style: italic; font-size: 15px;
-  color: var(--navy); border-bottom: 1px solid var(--line); text-wrap: balance;
-}
 
 .block { padding: 30px 24px 10px; }
 .block__head {
@@ -90,3 +85,23 @@ img { display: block; max-width: 100%; }
 }
 .foot__mark { width: 36px; height: 36px; flex: none; margin-top: 4px; opacity: 0.92; }
 .foot a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Mass times and directions, right under the photo */
+.mass { padding: 26px 24px 26px; border-bottom: 1px solid var(--line); background: var(--cream); }
+.times { margin-top: 6px; }
+.times__row {
+  display: grid; grid-template-columns: 9.5em 1fr; gap: 12px;
+  padding: 9px 0; border-top: 1px solid var(--line);
+}
+.times__row:first-child { border-top: 0; }
+.times dt { font-weight: 600; font-size: 15px; color: var(--navy); }
+.times dd { font-size: 15px; color: var(--navy-ink); }
+.visit__addr { margin-top: 14px; font-size: 15px; color: rgba(22, 36, 76, 0.75); }
+.visit { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.btn {
+  display: inline-block; padding: 9px 14px; border: 1px solid var(--navy);
+  font-size: 14px; font-weight: 600; color: var(--navy); background: transparent;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.btn:hover, .btn:focus-visible { background: var(--navy); color: var(--cream); }
+.foot__motto { display: inline-block; margin-top: 10px; font-family: var(--serif); font-style: italic; color: rgba(250, 249, 247, 0.65); }

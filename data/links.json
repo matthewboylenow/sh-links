@@ -1,16 +1,33 @@
 {
   "meta": {
-    "updatedAt": "2026-11-25T12:00:00-05:00",
-    "note": "Nov 25, 2026: Advent launch. Sources: Nov 24 email blast and 11/29 bulletin run, parish events calendar, Instagram posts via Buffer."
+    "updatedAt": "2026-11-29T20:00:00-05:00",
+    "note": "Mass times and directions added; post grid is the 3 newest Instagram posts whose caption sends people to a link."
+  },
+  "parish": {
+    "mass": [
+      {
+        "days": "Saturday Vigil",
+        "times": "5:00pm"
+      },
+      {
+        "days": "Sunday",
+        "times": "8:00am, 10:00am, 12:00pm, 6:00pm"
+      },
+      {
+        "days": "Monday to Saturday",
+        "times": "9:00am"
+      }
+    ],
+    "confession": "Saturday, 4:00pm to 4:30pm in the church, or by appointment",
+    "address": "1600 Rahway Avenue, Westfield, NJ 07090",
+    "phone": "908-232-1214",
+    "officeHours": "Parish Office: Monday to Friday, 9:30am to 5:00pm",
+    "maps": {
+      "apple": "https://maps.apple.com/?address=1600%20Rahway%20Avenue,%20Westfield,%20NJ%2007090&q=Saint%20Helen%20Church",
+      "google": "https://www.google.com/maps/search/?api=1&query=Saint+Helen+Church,+1600+Rahway+Avenue,+Westfield,+NJ+07090"
+    }
   },
   "featured": [
-    {
-      "id": "advent-wreath-kits",
-      "title": "Advent Wreath Kits",
-      "note": "Reserve online by tonight, November 25. Pickup is Sunday, 9:00am to noon, in the gym.",
-      "url": "https://my.sainthelen.org/OnlineReg/3289",
-      "end": "2026-11-26T00:00:00-05:00"
-    },
     {
       "id": "advent-christmas",
       "title": "Advent and Christmas at Saint Helen",
@@ -20,7 +37,7 @@
     {
       "id": "pray25",
       "title": "Pray25 on Hallow",
-      "note": "Starts Monday, November 30.",
+      "note": "A short daily prayer in the Hallow app, through Christmas Day.",
       "url": "https://hallow.app.link/pray25",
       "end": "2026-12-25T00:00:00-05:00"
     },
@@ -50,24 +67,44 @@
   ],
   "posts": [
     {
+      "id": "post-2026-11-30-homily-pray25",
+      "title": "Pray25 on Hallow",
+      "image": "/posts/2026-11-30-homily-pray25.jpg",
+      "alt": "Video from Msgr. Tom's First Sunday of Advent homily.",
+      "url": "https://hallow.app.link/pray25",
+      "start": "2026-11-30T19:15:00-05:00",
+      "end": "2026-12-25T00:00:00-05:00",
+      "bufferId": "6b0cc5bbfdca5b48941a53bd"
+    },
+    {
+      "id": "post-2026-11-29-pray25",
+      "title": "Pray25 on Hallow",
+      "image": "/posts/2026-11-29-pray25.jpg",
+      "alt": "Hallow's Advent Pray25 graphic for It's a Wonderful Life.",
+      "url": "https://hallow.app.link/pray25",
+      "start": "2026-11-29T21:00:00-05:00",
+      "end": "2026-12-25T00:00:00-05:00",
+      "bufferId": "6b0c7eba3e3c740122ddef92"
+    },
+    {
+      "id": "post-2026-11-29-advent-begins",
+      "title": "Advent and Christmas at Saint Helen",
+      "image": "/posts/2026-11-29-advent-begins.jpg",
+      "alt": "A full church at Saint Helen on the First Sunday of Advent, with the words God Is Near.",
+      "url": "https://sainthelen.org/advent/",
+      "start": "2026-11-29T14:15:00-05:00",
+      "end": "2027-01-11T00:00:00-05:00",
+      "bufferId": "6b0c79d6ccd88670282120d1"
+    },
+    {
       "id": "post-2026-11-21-all-in",
       "title": "The 2025-26 All In Report",
       "image": "/posts/2026-11-21-all-in-weekend.jpg",
       "alt": "Parishioners being greeted at the church doors, with the words Are you All In?",
       "url": "https://sainthelen.org/allin/",
-      "postedAt": "2026-11-21T17:14:00-05:00",
       "bufferId": "6b0217aac72676f5e9e52947",
-      "end": "2027-01-04T00:00:00-05:00"
-    },
-    {
-      "id": "post-2026-11-10-adoration",
-      "title": "Adoration in the chapel",
-      "image": "/posts/2026-11-10-adoration.jpg",
-      "alt": "The Saint Helen chapel altar with a gold monstrance and lit candles.",
-      "url": "https://sainthelen.org/adoration/",
-      "postedAt": "2026-11-10T13:10:00-05:00",
-      "bufferId": "6af35e0a94964d984f0a93e0",
-      "end": "2026-12-22T00:00:00-05:00"
+      "end": "2027-01-04T00:00:00-05:00",
+      "start": "2026-11-21T17:14:00-05:00"
     }
   ],
   "sections": [
@@ -89,6 +126,11 @@
           "id": "bulletin",
           "title": "This week's bulletin",
           "url": "https://sainthelen.org/bulletin/"
+        },
+        {
+          "id": "sacraments",
+          "title": "Baptisms, weddings and other sacraments",
+          "url": "https://sainthelen.org/sacraments/"
         },
         {
           "id": "events",

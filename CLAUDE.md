@@ -6,11 +6,15 @@ Saint Helen's link-in-bio page (replaces linktr.ee/sainthelen). Live at links.sa
 `data/links.json`. Nothing else should need to change for a normal update.
 
 - `featured[]`: the "Coming up" list. `{ id, title, url, note?, start?, end? }`. Keep it basic: the event name as the title, and the note is just the facts (day, date, time, place, deadline). No kicker lines, taglines or copywriting. Do not use the `label` field (Matthew, Nov 25, 2026).
-- `posts[]`: photo grid that mirrors Instagram posts. `{ id, title, url, image, alt?, postedAt, bufferId?, start?, end? }`. Put a 480x600 JPG in `public/posts/YYYY-MM-DD-slug.jpg` (resize the 1080x1350 post image, quality ~78) and use `/posts/...` as `image`. Newest first, 12 max. Only add a post when the post itself sends people to one specific page, and link to exactly that page. A post with no page of its own (a feast day, a thank-you, a reminder) stays out of the grid.
+- `posts[]`: photo grid that mirrors Instagram. The page shows the **3 newest live posts**, so the grid always matches the top of the Instagram feed. `{ id, title, url, image, alt?, start, end?, bufferId? }`.
+  - Only Instagram posts whose caption sends people to a link (a URL in the caption, or "link in bio" for a specific thing) go in, and the tile links to exactly that thing. A post with no link of its own (a feast day, a thank-you, a homily clip that only invites people to Mass) stays out. If the link is the parish website in general, leave it out too.
+  - `start` = the moment the post goes out (Buffer `dueAt`, Eastern offset). Add scheduled posts ahead of time; the tile appears on its own when the post goes live. `end` = when the link stops being useful (event start, registration deadline, end of season).
+  - Image: 480x600 JPG in `public/posts/YYYY-MM-DD-slug.jpg`. For photo posts, use the first image (Buffer asset `source`). For video posts, use the Buffer `thumbnail` URL (that is the cover Instagram shows), center-cropped to 4:5.
+- `parish`: Mass times, confession, address, phone, office hours and map links. Confirmed against sainthelen.org/sacraments on Nov 29, 2026. Holy day and Christmas schedules go in `featured[]` as dated items, not here.
 - `sections[]`: evergreen groups of links.
 
 ## Dates do the cleanup
-`start` and `end` are ISO times with the Eastern offset (`-05:00` in winter, `-04:00` in summer). Anything outside its window is hidden at render time, and the page re-renders at least hourly (`revalidate = 3600`), so dated items fall off on their own without a deploy. Every dated item needs an `end`: the event start for events, the deadline for registrations.
+`start` and `end` are ISO times with the Eastern offset (`-05:00` in winter, `-04:00` in summer). Anything outside its window is hidden at render time, and the page re-renders every five minutes (`revalidate = 300`), so dated items fall off on their own without a deploy. Every dated item needs an `end`: the event start for events, the deadline for registrations.
 
 ## Rules
 - Only link to pages that are live. curl every new URL first and use the final URL after redirects.
