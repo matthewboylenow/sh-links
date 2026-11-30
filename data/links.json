@@ -229,21 +229,36 @@
     },
     {
       "id": "families",
-      "title": "Families and young people",
+      "title": "Kids and families",
       "links": [
         {
-          "id": "kids-corner",
-          "title": "Kids Corner",
-          "url": "https://sainthelen.org/kids-corner/"
+          "id": "sing-n-pray",
+          "title": "Sing 'N Pray",
+          "note": "Families with children from newborns to age 4 gather for music and prayer on Wednesdays and Sundays.",
+          "url": "https://sainthelen.org/ministries/sing-n-pray/"
         },
         {
           "id": "cfc",
-          "title": "CFC Family Ministry",
+          "title": "Catholic Families Connect",
+          "note": "Parents of children from newborns to age 5 come together for family events through the year, and older siblings are always welcome.",
           "url": "https://sainthelen.org/ministries/catholic-families-connect/"
+        },
+        {
+          "id": "kids-corner",
+          "title": "Kids Corner",
+          "note": "Children ages 2 through 5 have their own worship time during the 10:00am Sunday Mass.",
+          "url": "https://sainthelen.org/kids-corner/"
+        },
+        {
+          "id": "eft",
+          "title": "Elementary Families Together",
+          "note": "Families with children in grades 1 through 4, along with their siblings, get together through the year to serve, pray and have fun.",
+          "url": "https://sainthelen.org/ministries/eft/"
         },
         {
           "id": "youth",
           "title": "High School Ministry",
+          "note": "High school students in grades 9 through 12 meet for youth nights, service projects and retreats.",
           "url": "https://sainthelen.org/youth-ministry/"
         }
       ]
