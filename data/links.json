@@ -35,6 +35,13 @@
       "end": "2027-01-11T00:00:00-05:00"
     },
     {
+      "id": "christmas-masses",
+      "title": "Christmas Mass times",
+      "note": "Christmas Eve, Thursday, December 24: 4:00pm, 6:00pm, 9:00pm and Midnight. Christmas Day, Friday, December 25: 10:00am and Noon. All in the church.",
+      "url": "https://sainthelen.org/advent/",
+      "end": "2026-12-25T12:00:00-05:00"
+    },
+    {
       "id": "pray25",
       "title": "Pray25 on Hallow",
       "note": "A short daily prayer in the Hallow app, through Christmas Day.",
@@ -47,6 +54,20 @@
       "note": "Friday, December 4, 7:00pm, in the church.",
       "url": "https://sainthelen.org/event/christmas-concert-2/",
       "end": "2026-12-04T19:00:00-05:00"
+    },
+    {
+      "id": "immaculate-conception",
+      "title": "Immaculate Conception",
+      "note": "Tuesday, December 8, a Holy Day of Obligation. Mass at 9:00am and 7:00pm in the church, with Adoration in between.",
+      "url": "https://sainthelen.org/advent/",
+      "end": "2026-12-08T19:00:00-05:00"
+    },
+    {
+      "id": "reconciliation-service",
+      "title": "Advent Reconciliation Service",
+      "note": "Thursday, December 10, 7:00pm, in the church.",
+      "url": "https://sainthelen.org/advent/",
+      "end": "2026-12-10T19:00:00-05:00"
     },
     {
       "id": "birthday-party-for-jesus",

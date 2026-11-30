@@ -6,7 +6,7 @@ Saint Helen's link-in-bio page (replaces linktr.ee/sainthelen). Live at links.sa
 `data/links.json`. Nothing else should need to change for a normal update.
 
 - `featured[]`: the "Coming up" list. `{ id, title, url, note?, start?, end? }`. Keep it basic: the event name as the title, and the note is just the facts (day, date, time, place, deadline). No kicker lines, taglines or copywriting. Do not use the `label` field (Matthew, Nov 25, 2026).
-- `posts[]`: photo grid that mirrors Instagram. The page shows the **3 newest live posts**, so the grid always matches the top of the Instagram feed. `{ id, title, url, image, alt?, start, end?, bufferId? }`.
+- `posts[]`: photo grid that mirrors Instagram. The page shows the **3 newest live posts** that qualify (below). `{ id, title, url, image, alt?, start, end?, bufferId? }`.
   - Only Instagram posts whose caption sends people to a link (a URL in the caption, or "link in bio" for a specific thing) go in, and the tile links to exactly that thing. A post with no link of its own (a feast day, a thank-you, a homily clip that only invites people to Mass) stays out. If the link is the parish website in general, leave it out too.
   - `start` = the moment the post goes out (Buffer `dueAt`, Eastern offset). Add scheduled posts ahead of time; the tile appears on its own when the post goes live. `end` = when the link stops being useful (event start, registration deadline, end of season).
   - Image: 480x600 JPG in `public/posts/YYYY-MM-DD-slug.jpg`. For photo posts, use the first image (Buffer asset `source`). For video posts, use the Buffer `thumbnail` URL (that is the cover Instagram shows), center-cropped to 4:5.
