@@ -80,7 +80,7 @@ export default function Page() {
       {posts.length > 0 && (
         <section className="block">
           <h2 className="block__head">From our posts</h2>
-          <p className="block__sub">Saw something on Instagram? Tap the matching photo.</p>
+          <p className="block__sub">If you saw something on our Instagram, tap the matching photo to go straight to it.</p>
           <ul className="grid">
             {posts.map((p) => (
               <li key={p.id}>
