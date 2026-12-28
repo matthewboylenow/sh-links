@@ -103,6 +103,66 @@
   ],
   "posts": [
     {
+      "id": "post-2027-01-04-cfc-new-year-dinner",
+      "title": "Catholic Families Connect New Year dinner",
+      "image": "/posts/2027-01-04-cfc-new-year-dinner.jpg",
+      "alt": "Happy New Year written in colorful crayon on brown paper with three crayon stars, above a white card for Catholic Families Connect.",
+      "url": "https://sainthelen.org/family",
+      "start": "2027-01-04T10:00:00-05:00",
+      "end": "2027-01-08T17:30:00-05:00",
+      "bufferId": "6b31ed9acd21efd262e6826e"
+    },
+    {
+      "id": "post-2027-01-03-following-christ",
+      "title": "Following Christ",
+      "image": "/posts/2027-01-03-following-christ.jpg",
+      "alt": "A twilight sky with stars fading from deep blue to orange over a dark hill, with the words Following Christ.",
+      "url": "https://sainthelen.org/christlife",
+      "start": "2027-01-03T14:00:00-05:00",
+      "end": "2027-01-05T19:30:00-05:00",
+      "bufferId": "6b31ed8431208f43e1da6268"
+    },
+    {
+      "id": "post-2027-01-02-called-and-gifted",
+      "title": "Called & Gifted",
+      "image": "/posts/2027-01-02-called-and-gifted.jpg",
+      "alt": "A detail of a painting of the Magi bringing golden gifts, with the words What gifts have you been given to bring?",
+      "url": "https://sainthelen.org/called",
+      "start": "2027-01-02T15:00:00-05:00",
+      "end": "2027-01-18T00:00:00-05:00",
+      "bufferId": "6b31ed41463a1e3678b803db"
+    },
+    {
+      "id": "post-2026-12-30-middle-school-retreat",
+      "title": "Middle School Retreat",
+      "image": "/posts/2026-12-30-middle-school-retreat.jpg",
+      "alt": "The words Shape your faith pressed into a slab of red clay, for the Middle School Retreat.",
+      "url": "https://sainthelen.org/middle-school",
+      "start": "2026-12-30T10:00:00-05:00",
+      "end": "2027-01-07T00:00:00-05:00",
+      "bufferId": "6b31eccbd04507edc8c5bc77"
+    },
+    {
+      "id": "post-2026-12-28-sing-n-pray-winter",
+      "title": "Sing 'N Pray winter session",
+      "image": "/posts/2026-12-28-sing-n-pray-winter.jpg",
+      "alt": "A drawing of a toy xylophone with six colored bars, each carrying a Sing 'N Pray class date.",
+      "url": "https://sainthelen.org/ministries/sing-n-pray/",
+      "start": "2026-12-28T10:00:00-05:00",
+      "end": "2027-01-20T10:00:00-05:00",
+      "bufferId": "6b31ec8865381f754b88433b"
+    },
+    {
+      "id": "post-2026-12-28-christmas-photos",
+      "title": "Our Christmas photo wall",
+      "image": "/posts/2026-12-28-christmas-photos.jpg",
+      "alt": "A large golden star against a dark green sky, made up of hundreds of tiny Christmas photos shared by parishioners.",
+      "url": "https://sainthelen.org/christmas-photos/",
+      "start": "2026-12-28T08:00:00-05:00",
+      "end": "2027-01-27T08:00:00-05:00",
+      "bufferId": "6b31ec6031208f43e1d9df2c"
+    },
+    {
       "id": "post-2026-12-02-advent-christmas-schedule",
       "title": "Advent and Christmas schedule",
       "image": "/posts/2026-12-02-advent-christmas-schedule.jpg",
