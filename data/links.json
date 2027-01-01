@@ -107,7 +107,7 @@
       "title": "Catholic Families Connect New Year dinner",
       "image": "/posts/2027-01-04-cfc-new-year-dinner.jpg",
       "alt": "Happy New Year written in colorful crayon on brown paper with three crayon stars, above a white card for Catholic Families Connect.",
-      "url": "https://sainthelen.org/family",
+      "url": "https://sainthelen.org/ministries/catholic-families-connect/",
       "start": "2027-01-04T10:00:00-05:00",
       "end": "2027-01-08T17:30:00-05:00",
       "bufferId": "6b31ed9acd21efd262e6826e"
@@ -117,7 +117,7 @@
       "title": "Following Christ",
       "image": "/posts/2027-01-03-following-christ.jpg",
       "alt": "A twilight sky with stars fading from deep blue to orange over a dark hill, with the words Following Christ.",
-      "url": "https://sainthelen.org/christlife",
+      "url": "https://sainthelen.org/christlife/",
       "start": "2027-01-03T14:00:00-05:00",
       "end": "2027-01-05T19:30:00-05:00",
       "bufferId": "6b31ed8431208f43e1da6268"
@@ -127,7 +127,7 @@
       "title": "Called & Gifted",
       "image": "/posts/2027-01-02-called-and-gifted.jpg",
       "alt": "A detail of a painting of the Magi bringing golden gifts, with the words What gifts have you been given to bring?",
-      "url": "https://sainthelen.org/called",
+      "url": "https://sainthelen.org/called/",
       "start": "2027-01-02T15:00:00-05:00",
       "end": "2027-01-18T00:00:00-05:00",
       "bufferId": "6b31ed41463a1e3678b803db"
@@ -137,7 +137,7 @@
       "title": "Middle School Retreat",
       "image": "/posts/2026-12-30-middle-school-retreat.jpg",
       "alt": "The words Shape your faith pressed into a slab of red clay, for the Middle School Retreat.",
-      "url": "https://sainthelen.org/middle-school",
+      "url": "https://sainthelen.org/middle-school/",
       "start": "2026-12-30T10:00:00-05:00",
       "end": "2027-01-07T00:00:00-05:00",
       "bufferId": "6b31eccbd04507edc8c5bc77"
@@ -161,26 +161,6 @@
       "start": "2026-12-28T08:00:00-05:00",
       "end": "2027-01-27T08:00:00-05:00",
       "bufferId": "6b31ec6031208f43e1d9df2c"
-    },
-    {
-      "id": "post-2026-12-02-advent-christmas-schedule",
-      "title": "Advent and Christmas schedule",
-      "image": "/posts/2026-12-02-advent-christmas-schedule.jpg",
-      "alt": "An aerial photo of Saint Helen at dusk, trimmed with garland and lights under a bright star, with the words Advent and Christmas at Saint Helen, the schedule.",
-      "url": "https://sainthelen.org/advent/",
-      "start": "2026-12-02T08:00:00-05:00",
-      "end": "2027-01-11T00:00:00-05:00",
-      "bufferId": "6b0ef12f26548dda8f2e5e71"
-    },
-    {
-      "id": "post-2026-11-29-advent-begins",
-      "title": "Advent and Christmas at Saint Helen",
-      "image": "/posts/2026-11-29-advent-begins.jpg",
-      "alt": "A full church at Saint Helen on the First Sunday of Advent, with the words God Is Near.",
-      "url": "https://sainthelen.org/advent/",
-      "start": "2026-11-29T14:15:00-05:00",
-      "end": "2027-01-11T00:00:00-05:00",
-      "bufferId": "6b0c79d6ccd88670282120d1"
     }
   ],
   "sections": [
